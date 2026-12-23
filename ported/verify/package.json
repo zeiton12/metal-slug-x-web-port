@@ -1,0 +1,12 @@
+{
+  "name": "metal-slug-x-web-port-verify",
+  "private": true,
+  "type": "module",
+  "description": "Verification harness for the Metal Slug X web port",
+  "scripts": {
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.56.0"
+  }
+}

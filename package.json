@@ -1,0 +1,52 @@
+{
+  "name": "metal-slug-x-web-port",
+  "version": "1.0.0",
+  "description": "Metal Slug X - Web Port: the original PlayStation disc running in the browser, served by a zero-dependency Node.js server with LAN multiplayer and service commands.",
+  "type": "module",
+  "bin": {
+    "msx": "bin/msx.mjs",
+    "metal-slug-x": "bin/msx.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "ported/index.html.br",
+    "ported/serve.mjs",
+    "ported/serve.impl.mjs.br",
+    "ported/assets/",
+    "ported/data/",
+    "ported/rom/",
+    "ported/tools/br-loader.mjs",
+    "ported/tools/disc-codec.mjs.br",
+    "ported/tools/net-server.mjs.br",
+    "ported/tools/xz-decompress.min.js.br",
+    "install.sh",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "metal-slug-x",
+    "psx",
+    "playstation",
+    "emulator",
+    "emulatorjs",
+    "web-port",
+    "lan-multiplayer"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zeiton12/metal-slug-x-web-port.git"
+  },
+  "homepage": "https://github.com/zeiton12/metal-slug-x-web-port#readme",
+  "bugs": {
+    "url": "https://github.com/zeiton12/metal-slug-x-web-port/issues"
+  },
+  "scripts": {
+    "start": "node bin/msx.mjs serve",
+    "test": "node bin/msx.mjs --version"
+  }
+}

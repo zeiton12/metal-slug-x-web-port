@@ -1,0 +1,23 @@
+PASS 4 connected pages all listed in every player list :: Player 1@127.0.0.1, Player 2@127.0.0.1, Player 3@127.0.0.1, Player 4@127.0.0.1
+PASS P1 PRESS START boots and auto-opens room as host :: {"id":"1f41cc8d-f767-a538-d04d-0937782e6296","name":"Metal Slug X","max":4,"owner":"Player 1","players":["Player 1"]}
+P1 stage: 320 × 240 · 1× integer (320 × 240)
+PASS Enter on p2 boots and auto-joins room (2 players) :: {"active":false,"syncing":true,"epoch":2,"framesRun":0,"mySlot":0,"slots":[],"status":"Host is syncing state…","stalled":false,"frozen":false,"gatePaused":true,"applyCount":0,"applyHash":"811c9dc5","lastCheck":null}
+PASS Enter on p3 boots and auto-joins room (3 players) :: {"active":false,"syncing":true,"epoch":3,"framesRun":0,"mySlot":0,"slots":[],"status":"Host is syncing state…","stalled":false,"frozen":false,"gatePaused":true,"applyCount":0,"applyHash":"811c9dc5","lastCheck":null}
+PASS Enter on p4 boots and auto-joins room (4 players) :: {"active":false,"syncing":false,"epoch":0,"framesRun":0,"mySlot":0,"slots":[],"status":"","stalled":false,"frozen":false,"gatePaused":false,"applyCount":0,"applyHash":"811c9dc5","lastCheck":null}
+PASS all 4 clients active in one lockstep epoch with slots [0,1,2,3] :: {"epoch":4,"slots":[0,1,2,3]}
+PASS lobby room lists 4 players :: {"id":"1f41cc8d-f767-a538-d04d-0937782e6296","name":"Metal Slug X","max":4,"owner":"Player 1","players":["Player 1","Player 2","Player 3","Player 4"]}
+PASS lockstep heartbeat matches on all 4 clients (same applied-input hash chain) :: {"frame":120,"epoch":4,"applyHash":"197a69ae","applyCount":131}
+PASS all 4 still active after host + P2 inputs :: [{"f":203,"c":204,"stalled":false,"active":true},{"f":203,"c":204,"stalled":false,"active":true},{"f":200,"c":201,"stalled":false,"active":true},{"f":202,"c":203,"stalled":false,"active":true}]
+PASS all 4 clients freeze at the exact same logical frame 234 :: [{"f":234,"c":234,"h":"bae7ec80"},{"f":234,"c":234,"h":"bae7ec80"},{"f":234,"c":234,"h":"bae7ec80"},{"f":234,"c":234,"h":"bae7ec80"}]
+PASS all 4 have identical applyCount and applyHash at freeze :: count=234 hash=bae7ec80
+PASS frozen canvases byte-identical across all 4 clients :: 8140a8c8127f 8140a8c8127f 8140a8c8127f 8140a8c8127f
+LAN address for 5th client: http://192.168.70.143:8147/
+PASS 5th connected client via LAN address (http://192.168.70.143:8147/) appears in every player list :: from 192.168.70.143:8147 -> Player 1, Player 2, Player 3, Player 4, Player 5
+PASS room stays at 4/4 max and 5th is shown waiting (room full) :: {"p1Row5":"●Player 1127.0.0.1HOST · P1 · YOU●Player 2127.0.0.1P2●Player 3127.0.0.1P3●Player 4127.0.0.1P4○Player 5192.168.70.143WAITING — ROOM FULL","p5Status":"●Player 1127.0.0.1HOST · P1●Player 2127.0.0.1P2●Player 3127.0.0.1P3●Player 4127.0.0.1P4○Player 5192.168.70.143WAITING — ROOM FULL"}
+PASS host leave dissolves room; remaining guests reset to waiting :: [{"np":false,"room":null,"pressed":false},{"np":false,"room":null,"pressed":false},{"np":false,"room":null,"pressed":false}]
+PASS P2 pressing Enter after host leave becomes new host :: {"id":"afc83988-7e29-d14d-5e7b-67100af01097","name":"Metal Slug X","max":4,"owner":"Player 2","players":["Player 2"]}
+PASS P3 pressing Enter auto-joins the new room and lockstep restarts (2 active) :: {"room":{"id":"afc83988-7e29-d14d-5e7b-67100af01097","name":"Metal Slug X","max":4,"owner":"Player 2","players":["Player 2","Player 3"]},"epoch":2,"slots":[0,1]}
+PASS no page errors/console errors on any client
+
+18/18 checks passed — ALL PASS
+lan_exit=0

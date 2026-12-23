@@ -1,0 +1,30 @@
+{
+  "native": {
+    "path": "E:\\Tea\\work\\compress2\\merge\\site\\verify\\evidence\\frames\\gameplay-native-320x240.png",
+    "size": [
+      320,
+      240
+    ]
+  },
+  "canvas": {
+    "path": "E:\\Tea\\work\\compress2\\merge\\site\\verify\\evidence\\frames\\gameplay-3x-canvas.png",
+    "size": [
+      960,
+      720
+    ]
+  },
+  "scale": 3,
+  "size_ok": true,
+  "blocks_total": 76800,
+  "blocks_uniform": 76800,
+  "blocks_exact": 46223,
+  "blocks_within_1lsb": 76800,
+  "max_channel_delta": 1,
+  "diff_pixels": 30577,
+  "canvas_pixels_total": 691200,
+  "blocks_uniform_pct": 100.0,
+  "blocks_exact_pct": 60.1862,
+  "blocks_within_1lsb_pct": 100.0,
+  "pixel_exact": false,
+  "pixel_perfect_upscale": true
+}

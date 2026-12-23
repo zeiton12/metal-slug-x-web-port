@@ -1,0 +1,180 @@
+{
+  "started": "2026-12-16T20:16:22.770Z",
+  "checks": {
+    "source_integrity": {
+      "pass": true,
+      "reconstructed_lossless": {
+        "Metal Slug X.img": true,
+        "Metal Slug X.sub": true
+      },
+      "ccd_copy_identical": true,
+      "container": {
+        "path": "rom/Metal Slug X.disc.xz",
+        "size": 15205244,
+        "sha256": "d8749a16b61b1df04358e8ff85324862bb355862df3a6f3ada60a6846f3fb962",
+        "decode_ms": 945
+      },
+      "ratio": 0.14004,
+      "sha256": {
+        "Metal Slug X.img": "8c918030831346fbead33f108e8c3fab84e315eef8739384d7d77c90a9060cad",
+        "Metal Slug X.sub": "1469f4c80711025e3fe1e1fa2ab7495a82bc24a177fe2af1fe5fe9d541ee472b",
+        "Metal Slug X.ccd": "5345d70c866fa6d074e35e045dea7dcded864bd488271145ab480c2ebe4b54d8"
+      }
+    },
+    "geometry": {
+      "pass": true,
+      "note": "1920x1080 viewport -> 3x integer stage 960x720; canvas backing store 960x720 (exact multiple of 320x240)"
+    },
+    "boot": {
+      "pass": true,
+      "matched": {
+        "disc": "Loaded CD Image: /Metal Slug X.img[+sub] (104320608 bytes)",
+        "serial": "CD-ROM ID: SLUS01212",
+        "exe": "manual booting 'SLUS_012.12;1'",
+        "geometry": "[Core]: Geometry: 256x240, Aspect: 1.333, FPS: 60.00, Sample rate: 44100.00 Hz",
+        "pixel_format": "Using PIXEL_FORMAT 2"
+      }
+    },
+    "pixel_fidelity_menu": {
+      "pass": true,
+      "canvas_backing_at_2x": [
+        640,
+        480
+      ],
+      "native_size": [
+        320,
+        240
+      ],
+      "at_3x": {
+        "scale": 3,
+        "canvas": [
+          960,
+          720
+        ],
+        "blocks_uniform_pct": 100,
+        "blocks_exact_pct": 89.138,
+        "blocks_within_1lsb_pct": 100,
+        "max_channel_delta": 1
+      },
+      "at_2x": {
+        "scale": 2,
+        "canvas": [
+          640,
+          480
+        ],
+        "blocks_uniform_pct": 100,
+        "blocks_exact_pct": 89.138,
+        "blocks_within_1lsb_pct": 100,
+        "max_channel_delta": 1
+      },
+      "note": "Canvas pixels are a pure nearest-neighbour block replication of the core's native 320x240 frame. Exact-value delta vs the PNG writer is <=1 LSB on a subset of pixels (RGB565->RGB888 rounding in the GL path); every 3x3/2x2 block is flat."
+    },
+    "input_and_play": {
+      "pass": true,
+      "frame_hashes": {
+        "gameplay-01-landed.png": "b40f75f55fb1e61bcb3de6f7ece6c86a56e7a4e1f2ce69108913da1e6bf07042",
+        "gameplay-02-running-right.png": "97e8c3241c881b612c67482ec7106ad01b5fcaaab228a0469936d3b084b8b9f8",
+        "gameplay-03-shooting.png": "f99ddcce3f66eee4212dc867e04571479d3369ab4619b7325505493c9f3efc78",
+        "gameplay-04-shooting-enemy-hit.png": "c1965bc6fd686ebf32a2464df2ef7d661b19952c3f91ae527e85e2acb67af037",
+        "gameplay-05-stopped.png": "52c2f77264bfd6c2d7f1b2f49c107ac5867ecfdfda2f0db1ddb2d01a2d734950",
+        "gameplay-06-jumping.png": "b6e1ada900244aaf95dac567beff9bb66c2e712d17a472a000bb7fbfee731bf1",
+        "gameplay-07-after-jump.png": "367d4198df2ff6de8f6743c6c2ea2bf22d03daa612c243351de076c06af9253f",
+        "gameplay-08-firing-left.png": "f1b9f009adc43bd468e552191f89df46b3f15bb5260a08841ce08c2c2510c33f",
+        "gameplay-09-grenade.png": "be95a643565801796f5130f8c8678c9936e317f628ec8bcdfc8ceec51bf5817a"
+      },
+      "pixels_changed_vs_landed": {
+        "gameplay-02-running-right.png": 439227,
+        "gameplay-03-shooting.png": 401868,
+        "gameplay-04-shooting-enemy-hit.png": 447975,
+        "gameplay-05-stopped.png": 417852,
+        "gameplay-06-jumping.png": 452322,
+        "gameplay-07-after-jump.png": 406287,
+        "gameplay-08-firing-left.png": 407205,
+        "gameplay-09-grenade.png": 407736
+      },
+      "note": "Gameplay frames captured with the web-port layout: D (run right) / Z (PS Square, shoot) / Space (PS Cross, jump) / A (walk left) / Q (PS Circle, grenade); menus (ARCADE MISSION -> OK? YES -> Marco) confirmed with Space (PS Cross)."
+    },
+    "pixel_fidelity_gameplay": {
+      "pass": true,
+      "canvas_blocks_uniform_pct": 100,
+      "blocks_exact_pct": 60.1862,
+      "max_channel_delta": 1,
+      "native_size": [
+        320,
+        240
+      ],
+      "canvas_size": [
+        960,
+        720
+      ],
+      "note": "Gameplay scene is animated, so the native snapshot and canvas freeze were taken 1-3 emulated frames apart; the structural check (100% flat 3x3 blocks = pure nearest-neighbour 3x upscale of a 320x240 frame) is the pass criterion here. Exact-value comparison is proven on the static menu above."
+    },
+    "reproducibility": {
+      "pass": true,
+      "session1_canvas_sha256": "c19d09c5df1db53a90428fe0c688b0c40b43e11b6c3c14bf16faa724ade08a0e",
+      "session2_canvas_sha256": "c19d09c5df1db53a90428fe0c688b0c40b43e11b6c3c14bf16faa724ade08a0e",
+      "byte_identical_png": true,
+      "session2_blocks_uniform_pct": 100,
+      "session2_blocks_exact_pct": 89.138,
+      "note": "Fresh browser context (new storage, separate boot of the disc image) restored the saved menu state; its 960x720 canvas capture is byte-identical to session 1's."
+    }
+  },
+  "evidence": {
+    "landing": "evidence/screens/01-landing.png",
+    "geometry": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "devicePixelRatio": 1,
+      "stage": [
+        960,
+        720
+      ],
+      "scale": "3",
+      "canvasBacking": [
+        960,
+        720
+      ]
+    },
+    "menu": "evidence/screens/02-main-menu.png",
+    "geometry_2x": {
+      "canvasBacking": [
+        640,
+        480
+      ]
+    },
+    "soldier_select": "evidence/screens/03-soldier-select.png",
+    "gameplay": "evidence/screens/05-gameplay-full-page.png",
+    "external_hosts_contacted": [
+      "127.0.0.1:8148",
+      ""
+    ],
+    "gameplay-01-landed.png": "evidence/frames/gameplay-01-landed.png",
+    "gameplay-02-running-right.png": "evidence/frames/gameplay-02-running-right.png",
+    "gameplay-03-shooting.png": "evidence/frames/gameplay-03-shooting.png",
+    "gameplay-04-shooting-enemy-hit.png": "evidence/frames/gameplay-04-shooting-enemy-hit.png",
+    "gameplay-05-stopped.png": "evidence/frames/gameplay-05-stopped.png",
+    "gameplay-06-jumping.png": "evidence/frames/gameplay-06-jumping.png",
+    "gameplay-07-after-jump.png": "evidence/frames/gameplay-07-after-jump.png",
+    "gameplay-08-firing-left.png": "evidence/frames/gameplay-08-firing-left.png",
+    "gameplay-09-grenade.png": "evidence/frames/gameplay-09-grenade.png",
+    "gameplay-3x-canvas.png": "evidence/frames/gameplay-3x-canvas.png",
+    "gameplay-native-320x240.png": "evidence/frames/gameplay-native-320x240.png",
+    "menu-2x-canvas-element.png": "evidence/frames/menu-2x-canvas-element.png",
+    "menu-2x-canvas.png": "evidence/frames/menu-2x-canvas.png",
+    "menu-3x-canvas-after-native.png": "evidence/frames/menu-3x-canvas-after-native.png",
+    "menu-3x-canvas-session2.png": "evidence/frames/menu-3x-canvas-session2.png",
+    "menu-3x-canvas.png": "evidence/frames/menu-3x-canvas.png",
+    "menu-native-320x240.png": "evidence/frames/menu-native-320x240.png",
+    "menu-native-session2.png": "evidence/frames/menu-native-session2.png",
+    "screen:01-landing.png": "evidence/screens/01-landing.png",
+    "screen:02-main-menu.png": "evidence/screens/02-main-menu.png",
+    "screen:03-soldier-select.png": "evidence/screens/03-soldier-select.png",
+    "screen:04-mission-1-start.png": "evidence/screens/04-mission-1-start.png",
+    "screen:05-gameplay-full-page.png": "evidence/screens/05-gameplay-full-page.png",
+    "screen:06-play-sequence.png": "evidence/screens/06-play-sequence.png"
+  },
+  "finished": "2026-12-16T20:18:37.995Z",
+  "all_passed": true
+}

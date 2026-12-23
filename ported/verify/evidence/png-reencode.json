@@ -1,0 +1,666 @@
+{
+  "method": "Pillow 12.1: RGB/RGBA optimize=True compress_level=9; palette P-256 only when the RGB roundtrip is pixel-identical; metadata stripped. File replaced only when the decode is dimension- and pixel-identical.",
+  "files": [
+    {
+      "path": "page-1920x1080.png",
+      "action": "reencoded",
+      "encoding": "RGB",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "before_bytes": 151999,
+      "after_bytes": 144548,
+      "before_sha256": "7f1851bf54a3c9a451bfff91dad646b863841620cc40ac45e510c7b8e103d117",
+      "after_sha256": "736c7accb67b64a9cf1e45917975c8bd6ac198cab2d794dc516598ccc325de65",
+      "original_sha256": "7f1851bf54a3c9a451bfff91dad646b863841620cc40ac45e510c7b8e103d117",
+      "pixel_sha256": "e817bd4af5c328523483f6a17ea9547769a4bcfcfc84687e3ea8df335424a314",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/gameplay-01-landed.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        721
+      ],
+      "before_bytes": 36528,
+      "after_bytes": 19916,
+      "before_sha256": "b40f75f55fb1e61bcb3de6f7ece6c86a56e7a4e1f2ce69108913da1e6bf07042",
+      "after_sha256": "51c95ba0c542a0541bfe21ebc14ccefdd3e5d142c724c82528490d660500f460",
+      "original_sha256": "b40f75f55fb1e61bcb3de6f7ece6c86a56e7a4e1f2ce69108913da1e6bf07042",
+      "pixel_sha256": "8556d9753a6dbbe1c88a0e525d1d52c98444a726e814cfc24fb82c96a43fe379",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/gameplay-02-running-right.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        721
+      ],
+      "before_bytes": 35015,
+      "after_bytes": 19308,
+      "before_sha256": "97e8c3241c881b612c67482ec7106ad01b5fcaaab228a0469936d3b084b8b9f8",
+      "after_sha256": "daf76ddb4b823aafb049626fa9f705e564ede81833b9e5d08c963849fb436aa2",
+      "original_sha256": "97e8c3241c881b612c67482ec7106ad01b5fcaaab228a0469936d3b084b8b9f8",
+      "pixel_sha256": "4a5d7a68c5499c32e4a67e80c850453a5eefa907fb838ada0b28ced7f64818df",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/gameplay-03-shooting.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        721
+      ],
+      "before_bytes": 36599,
+      "after_bytes": 20217,
+      "before_sha256": "f99ddcce3f66eee4212dc867e04571479d3369ab4619b7325505493c9f3efc78",
+      "after_sha256": "d2dfbef8aa15e212d028bb970aacd8794469556bda57d457e0eb165fbfda64d4",
+      "original_sha256": "f99ddcce3f66eee4212dc867e04571479d3369ab4619b7325505493c9f3efc78",
+      "pixel_sha256": "3a0624064ed4bec46ca189f762e2c28a909fdddae7b4fa19175656f5cc9afd4f",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/gameplay-04-shooting-enemy-hit.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        721
+      ],
+      "before_bytes": 40474,
+      "after_bytes": 21571,
+      "before_sha256": "c1965bc6fd686ebf32a2464df2ef7d661b19952c3f91ae527e85e2acb67af037",
+      "after_sha256": "61f8e55f4501c9baa91cb0bdb85729c9916e09a3849a7fbdea28cb0d295daa68",
+      "original_sha256": "c1965bc6fd686ebf32a2464df2ef7d661b19952c3f91ae527e85e2acb67af037",
+      "pixel_sha256": "1efcaf68896091310eee9e54226e9c093648d6376aa03478a7536be64fe04bd4",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/gameplay-05-stopped.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        721
+      ],
+      "before_bytes": 40887,
+      "after_bytes": 21904,
+      "before_sha256": "52c2f77264bfd6c2d7f1b2f49c107ac5867ecfdfda2f0db1ddb2d01a2d734950",
+      "after_sha256": "7930e45a9504fe5bdb91d9a670570d81c2b677c197c3be5ac6b3231fa6df9cc4",
+      "original_sha256": "52c2f77264bfd6c2d7f1b2f49c107ac5867ecfdfda2f0db1ddb2d01a2d734950",
+      "pixel_sha256": "8d13b2a4fe496a276984f175523f9aaffdea56970808e93f72dad53c9e1abe93",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/gameplay-06-jumping.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        721
+      ],
+      "before_bytes": 41628,
+      "after_bytes": 22036,
+      "before_sha256": "b6e1ada900244aaf95dac567beff9bb66c2e712d17a472a000bb7fbfee731bf1",
+      "after_sha256": "65cacc2dad7cf0ee8fea7ecef5216ac23e8d073413aebbdb05ef245949bd224a",
+      "original_sha256": "b6e1ada900244aaf95dac567beff9bb66c2e712d17a472a000bb7fbfee731bf1",
+      "pixel_sha256": "c0b79f0ac12879db8824003d7afbc57744e83bb5b39867cff1172738f1d4dfa2",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/gameplay-07-after-jump.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        721
+      ],
+      "before_bytes": 41224,
+      "after_bytes": 21980,
+      "before_sha256": "367d4198df2ff6de8f6743c6c2ea2bf22d03daa612c243351de076c06af9253f",
+      "after_sha256": "a52e4174fc882bdce5b6308395d0ad2d45c9293d343a653831872a287ff8f20c",
+      "original_sha256": "367d4198df2ff6de8f6743c6c2ea2bf22d03daa612c243351de076c06af9253f",
+      "pixel_sha256": "6a80b70e9d80c66a17df239113230b87b19a521966f33acc1a03e5bf6a988791",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/gameplay-08-firing-left.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        721
+      ],
+      "before_bytes": 42528,
+      "after_bytes": 22454,
+      "before_sha256": "f1b9f009adc43bd468e552191f89df46b3f15bb5260a08841ce08c2c2510c33f",
+      "after_sha256": "d2b5ff8a839c23512f3c8d21157132822777de62b68ae60ba141aff44815a560",
+      "original_sha256": "f1b9f009adc43bd468e552191f89df46b3f15bb5260a08841ce08c2c2510c33f",
+      "pixel_sha256": "3b60ac9000fe8b3076abea97f478988a2bbb1ba6abc1da8b6170a915ae6af1e3",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/gameplay-09-grenade.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        721
+      ],
+      "before_bytes": 41231,
+      "after_bytes": 22035,
+      "before_sha256": "be95a643565801796f5130f8c8678c9936e317f628ec8bcdfc8ceec51bf5817a",
+      "after_sha256": "83d2ef1823d7540781f099958029b7c06a0512cb242602e5674adaffb46896e3",
+      "original_sha256": "be95a643565801796f5130f8c8678c9936e317f628ec8bcdfc8ceec51bf5817a",
+      "pixel_sha256": "96f9835a0dcec5934477780ab6653d71b6441232bad7ceaa0bead24aafa4f311",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/gameplay-3x-canvas.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        720
+      ],
+      "before_bytes": 41509,
+      "after_bytes": 21923,
+      "before_sha256": "49c010d1ad4fa614be6e2b5101b6702c2c77547033a64b23a72bf5d5d5cdc002",
+      "after_sha256": "f92cde5d206c8cb4cfd735a33d48f77ccd0ce1a13054a249c4ae71e6e3dce70d",
+      "original_sha256": "49c010d1ad4fa614be6e2b5101b6702c2c77547033a64b23a72bf5d5d5cdc002",
+      "pixel_sha256": "df15da9726540c52d14f9e3d03ff63c0fe1ebd13b7d259df34c2946853597508",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/gameplay-native-320x240.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        320,
+        240
+      ],
+      "before_bytes": 30256,
+      "after_bytes": 15667,
+      "before_sha256": "6df8cb9d1172264727c1c2b5d01bb0ced5f84fbb6333acb547d47e6988a328d0",
+      "after_sha256": "34ae2b28467c6b80218478ea6cb6663506d50fdd1ef992fff020a024a73ea0b9",
+      "original_sha256": "6df8cb9d1172264727c1c2b5d01bb0ced5f84fbb6333acb547d47e6988a328d0",
+      "pixel_sha256": "390ffdbc64768f269eebdbe94b634fd702c62198513701ba98ca49dccd0828e6",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/menu-2x-canvas-element.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        721
+      ],
+      "before_bytes": 17931,
+      "after_bytes": 10970,
+      "before_sha256": "502ed4d90d3f7394225cf4b3f0f9ddb41113b654cc83ee74bcae590f68181b98",
+      "after_sha256": "992dcc4a3e8cc624acb0adc4d146d4667a5914977ea0ceb058ecc5d3a893ed90",
+      "original_sha256": "502ed4d90d3f7394225cf4b3f0f9ddb41113b654cc83ee74bcae590f68181b98",
+      "pixel_sha256": "142106eb759514f7287973e8e6f6b23b2a342951a3f66c2897004cec1375de34",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/menu-2x-canvas.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        640,
+        480
+      ],
+      "before_bytes": 14243,
+      "after_bytes": 8789,
+      "before_sha256": "dc99e71bfe5e338a9199e861881fbf5c125d4ceb0785a5cd9d68a3a886ad3f06",
+      "after_sha256": "db0ee255015cbb5b533ed0f95e5dc71b1ece5414fa2cb6fd381a202f0e6d940f",
+      "original_sha256": "dc99e71bfe5e338a9199e861881fbf5c125d4ceb0785a5cd9d68a3a886ad3f06",
+      "pixel_sha256": "06934ebed3dca9b27068174ac24801899d7aa5b3dadf43157877b3ea90508dd6",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/menu-3x-canvas-after-native.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        720
+      ],
+      "before_bytes": 17917,
+      "after_bytes": 10961,
+      "before_sha256": "c19d09c5df1db53a90428fe0c688b0c40b43e11b6c3c14bf16faa724ade08a0e",
+      "after_sha256": "645aacfadd2d5764557d65a405a0f66db5030f52af9c61d8e3576c0e5ec2ebe1",
+      "original_sha256": "c19d09c5df1db53a90428fe0c688b0c40b43e11b6c3c14bf16faa724ade08a0e",
+      "pixel_sha256": "dd18e34a9e34f241aae83cede68fcf7424bda49dd271f12632673b6eac74b597",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/menu-3x-canvas-session2.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        720
+      ],
+      "before_bytes": 17917,
+      "after_bytes": 10961,
+      "before_sha256": "c19d09c5df1db53a90428fe0c688b0c40b43e11b6c3c14bf16faa724ade08a0e",
+      "after_sha256": "645aacfadd2d5764557d65a405a0f66db5030f52af9c61d8e3576c0e5ec2ebe1",
+      "original_sha256": "c19d09c5df1db53a90428fe0c688b0c40b43e11b6c3c14bf16faa724ade08a0e",
+      "pixel_sha256": "dd18e34a9e34f241aae83cede68fcf7424bda49dd271f12632673b6eac74b597",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/menu-3x-canvas.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        720
+      ],
+      "before_bytes": 17917,
+      "after_bytes": 10961,
+      "before_sha256": "c19d09c5df1db53a90428fe0c688b0c40b43e11b6c3c14bf16faa724ade08a0e",
+      "after_sha256": "645aacfadd2d5764557d65a405a0f66db5030f52af9c61d8e3576c0e5ec2ebe1",
+      "original_sha256": "c19d09c5df1db53a90428fe0c688b0c40b43e11b6c3c14bf16faa724ade08a0e",
+      "pixel_sha256": "dd18e34a9e34f241aae83cede68fcf7424bda49dd271f12632673b6eac74b597",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/menu-native-320x240.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        320,
+        240
+      ],
+      "before_bytes": 10295,
+      "after_bytes": 6464,
+      "before_sha256": "428c91b319912a2cce8b68a3099d730c181b856c29a2562f499a623dc75bd90a",
+      "after_sha256": "aaed277548c573b179a3ae56cd7871eb5d38c4d0f689ffa36643401f659e1c3d",
+      "original_sha256": "428c91b319912a2cce8b68a3099d730c181b856c29a2562f499a623dc75bd90a",
+      "pixel_sha256": "c00682a2aa41f327f892a8494041cab7154cddbae0ea8db819cb70f591d89f8b",
+      "pixels_identical": true
+    },
+    {
+      "path": "frames/menu-native-session2.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        320,
+        240
+      ],
+      "before_bytes": 10295,
+      "after_bytes": 6464,
+      "before_sha256": "428c91b319912a2cce8b68a3099d730c181b856c29a2562f499a623dc75bd90a",
+      "after_sha256": "aaed277548c573b179a3ae56cd7871eb5d38c4d0f689ffa36643401f659e1c3d",
+      "original_sha256": "428c91b319912a2cce8b68a3099d730c181b856c29a2562f499a623dc75bd90a",
+      "pixel_sha256": "c00682a2aa41f327f892a8494041cab7154cddbae0ea8db819cb70f591d89f8b",
+      "pixels_identical": true
+    },
+    {
+      "path": "lan/01-lobby-4-players.png",
+      "action": "reencoded",
+      "encoding": "RGB",
+      "mode": "RGB",
+      "size": [
+        1024,
+        640
+      ],
+      "before_bytes": 93649,
+      "after_bytes": 85026,
+      "before_sha256": "5de7c6145b77d9804eb0ce52dbbe6379a47fa19850cb0adc7bdadbf048125e83",
+      "after_sha256": "e16a9228ed497d6f4e7f1237962be3b20610a62e37643a420894e4f2a29e9e33",
+      "original_sha256": "5de7c6145b77d9804eb0ce52dbbe6379a47fa19850cb0adc7bdadbf048125e83",
+      "pixel_sha256": "ca7460670c3c1a3f45b2a0ede015b9bb7edf56724a011bff90c9030492ddb5e4",
+      "pixels_identical": true
+    },
+    {
+      "path": "lan/02-frozen-p1.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        320,
+        241
+      ],
+      "before_bytes": 8557,
+      "after_bytes": 4245,
+      "before_sha256": "8140a8c8127f627adafc6cdac73d8327554731d5635eb72d121d6441d98f2cce",
+      "after_sha256": "9e71601f9515d1a1d51be48171d279ceb9ecae902183cf8c101096de62cf46d3",
+      "original_sha256": "8140a8c8127f627adafc6cdac73d8327554731d5635eb72d121d6441d98f2cce",
+      "pixel_sha256": "86422fff4a0725568604ced0a682a62150439c07f36e4d9b51393e2d68ac0ee9",
+      "pixels_identical": true
+    },
+    {
+      "path": "lan/02-frozen-p2.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        320,
+        241
+      ],
+      "before_bytes": 8557,
+      "after_bytes": 4245,
+      "before_sha256": "8140a8c8127f627adafc6cdac73d8327554731d5635eb72d121d6441d98f2cce",
+      "after_sha256": "9e71601f9515d1a1d51be48171d279ceb9ecae902183cf8c101096de62cf46d3",
+      "original_sha256": "8140a8c8127f627adafc6cdac73d8327554731d5635eb72d121d6441d98f2cce",
+      "pixel_sha256": "86422fff4a0725568604ced0a682a62150439c07f36e4d9b51393e2d68ac0ee9",
+      "pixels_identical": true
+    },
+    {
+      "path": "lan/02-frozen-p3.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        320,
+        241
+      ],
+      "before_bytes": 8557,
+      "after_bytes": 4245,
+      "before_sha256": "8140a8c8127f627adafc6cdac73d8327554731d5635eb72d121d6441d98f2cce",
+      "after_sha256": "9e71601f9515d1a1d51be48171d279ceb9ecae902183cf8c101096de62cf46d3",
+      "original_sha256": "8140a8c8127f627adafc6cdac73d8327554731d5635eb72d121d6441d98f2cce",
+      "pixel_sha256": "86422fff4a0725568604ced0a682a62150439c07f36e4d9b51393e2d68ac0ee9",
+      "pixels_identical": true
+    },
+    {
+      "path": "lan/02-frozen-p4.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        320,
+        241
+      ],
+      "before_bytes": 8557,
+      "after_bytes": 4245,
+      "before_sha256": "8140a8c8127f627adafc6cdac73d8327554731d5635eb72d121d6441d98f2cce",
+      "after_sha256": "9e71601f9515d1a1d51be48171d279ceb9ecae902183cf8c101096de62cf46d3",
+      "original_sha256": "8140a8c8127f627adafc6cdac73d8327554731d5635eb72d121d6441d98f2cce",
+      "pixel_sha256": "86422fff4a0725568604ced0a682a62150439c07f36e4d9b51393e2d68ac0ee9",
+      "pixels_identical": true
+    },
+    {
+      "path": "lan/03-page-p1.png",
+      "action": "reencoded",
+      "encoding": "RGB",
+      "mode": "RGB",
+      "size": [
+        1024,
+        640
+      ],
+      "before_bytes": 99681,
+      "after_bytes": 91520,
+      "before_sha256": "0654be875f572528f76166e49b2231010de8dca654a0e9d1956ca55b0cc3138d",
+      "after_sha256": "b13266d0e13b92196b3739f098a08f7a58c64f5f7daa38765c7c34b7d634bbb8",
+      "original_sha256": "0654be875f572528f76166e49b2231010de8dca654a0e9d1956ca55b0cc3138d",
+      "pixel_sha256": "be92d8c750978431ea2bf9f8c4f28bd7f486b40bbda6a476a1636bcd68f20391",
+      "pixels_identical": true
+    },
+    {
+      "path": "lan/03-page-p2.png",
+      "action": "reencoded",
+      "encoding": "RGB",
+      "mode": "RGB",
+      "size": [
+        1024,
+        640
+      ],
+      "before_bytes": 99681,
+      "after_bytes": 91520,
+      "before_sha256": "0654be875f572528f76166e49b2231010de8dca654a0e9d1956ca55b0cc3138d",
+      "after_sha256": "b13266d0e13b92196b3739f098a08f7a58c64f5f7daa38765c7c34b7d634bbb8",
+      "original_sha256": "0654be875f572528f76166e49b2231010de8dca654a0e9d1956ca55b0cc3138d",
+      "pixel_sha256": "be92d8c750978431ea2bf9f8c4f28bd7f486b40bbda6a476a1636bcd68f20391",
+      "pixels_identical": true
+    },
+    {
+      "path": "lan/03-page-p3.png",
+      "action": "reencoded",
+      "encoding": "RGB",
+      "mode": "RGB",
+      "size": [
+        1024,
+        640
+      ],
+      "before_bytes": 99681,
+      "after_bytes": 91520,
+      "before_sha256": "0654be875f572528f76166e49b2231010de8dca654a0e9d1956ca55b0cc3138d",
+      "after_sha256": "b13266d0e13b92196b3739f098a08f7a58c64f5f7daa38765c7c34b7d634bbb8",
+      "original_sha256": "0654be875f572528f76166e49b2231010de8dca654a0e9d1956ca55b0cc3138d",
+      "pixel_sha256": "be92d8c750978431ea2bf9f8c4f28bd7f486b40bbda6a476a1636bcd68f20391",
+      "pixels_identical": true
+    },
+    {
+      "path": "lan/03-page-p4.png",
+      "action": "reencoded",
+      "encoding": "RGB",
+      "mode": "RGB",
+      "size": [
+        1024,
+        640
+      ],
+      "before_bytes": 99681,
+      "after_bytes": 91520,
+      "before_sha256": "0654be875f572528f76166e49b2231010de8dca654a0e9d1956ca55b0cc3138d",
+      "after_sha256": "b13266d0e13b92196b3739f098a08f7a58c64f5f7daa38765c7c34b7d634bbb8",
+      "original_sha256": "0654be875f572528f76166e49b2231010de8dca654a0e9d1956ca55b0cc3138d",
+      "pixel_sha256": "be92d8c750978431ea2bf9f8c4f28bd7f486b40bbda6a476a1636bcd68f20391",
+      "pixels_identical": true
+    },
+    {
+      "path": "lan/04-lobby-5th-room-full.png",
+      "action": "reencoded",
+      "encoding": "RGB",
+      "mode": "RGB",
+      "size": [
+        1024,
+        640
+      ],
+      "before_bytes": 99681,
+      "after_bytes": 91520,
+      "before_sha256": "0654be875f572528f76166e49b2231010de8dca654a0e9d1956ca55b0cc3138d",
+      "after_sha256": "b13266d0e13b92196b3739f098a08f7a58c64f5f7daa38765c7c34b7d634bbb8",
+      "original_sha256": "0654be875f572528f76166e49b2231010de8dca654a0e9d1956ca55b0cc3138d",
+      "pixel_sha256": "be92d8c750978431ea2bf9f8c4f28bd7f486b40bbda6a476a1636bcd68f20391",
+      "pixels_identical": true
+    },
+    {
+      "path": "lan/05-p5-room-full.png",
+      "action": "reencoded",
+      "encoding": "RGB",
+      "mode": "RGB",
+      "size": [
+        1024,
+        640
+      ],
+      "before_bytes": 94070,
+      "after_bytes": 85470,
+      "before_sha256": "5cfda7cac97b08b3f7c9b6d0c95952251d53171a047a9348d3dd4bbe42ba1598",
+      "after_sha256": "650169eb21ee4d23f91a2fcde0e95770f03c58b318593563248e3e5e038f7367",
+      "original_sha256": "5cfda7cac97b08b3f7c9b6d0c95952251d53171a047a9348d3dd4bbe42ba1598",
+      "pixel_sha256": "8dd569156b877bca36c3ec1133176f84d2ca5805091281c26a8eaade3acaa68c",
+      "pixels_identical": true
+    },
+    {
+      "path": "screens/01-landing.png",
+      "action": "reencoded",
+      "encoding": "RGB",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "before_bytes": 142098,
+      "after_bytes": 131104,
+      "before_sha256": "d14d5e7eb820d53f63d943bac6e35efae4e03173e9265d5b5587ba7f62141d58",
+      "after_sha256": "4d6d0770100356d3933376a252c2246dc6050f08a5265cd11dd2d42ec472b0df",
+      "original_sha256": "d14d5e7eb820d53f63d943bac6e35efae4e03173e9265d5b5587ba7f62141d58",
+      "pixel_sha256": "7d7a4315967791ae5f5db8f1b73cd232f369401e424a3c957c45f51fa61401fa",
+      "pixels_identical": true
+    },
+    {
+      "path": "screens/02-main-menu.png",
+      "action": "reencoded",
+      "encoding": "RGB",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "before_bytes": 154610,
+      "after_bytes": 143187,
+      "before_sha256": "18e349599dcdc1f1581321a53e93fd59462cc458cfecd7524cb1bbe4ca31b675",
+      "after_sha256": "e61870fdb029683275c446fbe4023f58856a0962216b338396b9edfbdce1ef3c",
+      "original_sha256": "18e349599dcdc1f1581321a53e93fd59462cc458cfecd7524cb1bbe4ca31b675",
+      "pixel_sha256": "216ea73499fa0f95c89ed6e381b077f34496599a36c84a13a4a6c5ced47f77af",
+      "pixels_identical": true
+    },
+    {
+      "path": "screens/03-soldier-select.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        721
+      ],
+      "before_bytes": 52394,
+      "after_bytes": 27860,
+      "before_sha256": "0b5796662e713abe049b321bfcb21a47e141bfcd2173ade58309862998d930b6",
+      "after_sha256": "e7626020c7de229d3e506a41062e1303ee219a8a054b6106ca322f8860472978",
+      "original_sha256": "0b5796662e713abe049b321bfcb21a47e141bfcd2173ade58309862998d930b6",
+      "pixel_sha256": "797ddf31ad6e78f752aede03fcae0320c539a2aec276645dca48429a15593264",
+      "pixels_identical": true
+    },
+    {
+      "path": "screens/04-mission-1-start.png",
+      "action": "reencoded",
+      "encoding": "P-256",
+      "mode": "RGB",
+      "size": [
+        960,
+        721
+      ],
+      "before_bytes": 35229,
+      "after_bytes": 19615,
+      "before_sha256": "b96e279a70171d89e1ffd3b6e0d3233bba262b3b326b8f45d05e6f80fe1a9ea6",
+      "after_sha256": "53b85314616c8d6977c5e0b4915c3ebee72028d6357c0efcfea91f00a31ad519",
+      "original_sha256": "b96e279a70171d89e1ffd3b6e0d3233bba262b3b326b8f45d05e6f80fe1a9ea6",
+      "pixel_sha256": "d4ebc6a93b5b551a530864e35a7f2c469226dd8fc27c3c30ed31a5fa5e419877",
+      "pixels_identical": true
+    },
+    {
+      "path": "screens/05-gameplay-full-page.png",
+      "action": "reencoded",
+      "encoding": "RGB",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "before_bytes": 188590,
+      "after_bytes": 177321,
+      "before_sha256": "3de1ef0b99a6b35a5f9be06ea3d1d9b059891f8c42c0ea303047afab6a416458",
+      "after_sha256": "a399e81af60d08b65e1f1e4643d2be411f6cb7665350ef57e9a86e074dec3904",
+      "original_sha256": "3de1ef0b99a6b35a5f9be06ea3d1d9b059891f8c42c0ea303047afab6a416458",
+      "pixel_sha256": "26fa30eea824707a7e252d85d273821d534eb17b87c6eb397f8b98fe9fa861d5",
+      "pixels_identical": true
+    },
+    {
+      "path": "screens/06-play-sequence.png",
+      "action": "kept",
+      "mode": "RGB",
+      "size": [
+        976,
+        790
+      ],
+      "before_bytes": 145440,
+      "after_bytes": 145440,
+      "before_sha256": "af48d8d5dc5b4456a9bc7e89da091604c08dc2961f771ba2b8bd1eaa70a286eb",
+      "after_sha256": "af48d8d5dc5b4456a9bc7e89da091604c08dc2961f771ba2b8bd1eaa70a286eb",
+      "pixel_sha256": "27a21268d9666d5da99f3db305a2999850194eb089dd3b897053f0a85369d0d6",
+      "pixels_identical": true
+    }
+  ],
+  "totals": {
+    "before_bytes": 2125106,
+    "after_bytes": 1728732,
+    "saved_bytes": 396374,
+    "saved_pct": 18.65
+  },
+  "pixel_identity": {
+    "files_checked": 36,
+    "pixels_identical": 36,
+    "failed": 0
+  },
+  "report_json_hash_map": {
+    "1469f4c80711025e3fe1e1fa2ab7495a82bc24a177fe2af1fe5fe9d541ee472b": "1469f4c80711025e3fe1e1fa2ab7495a82bc24a177fe2af1fe5fe9d541ee472b",
+    "367d4198df2ff6de8f6743c6c2ea2bf22d03daa612c243351de076c06af9253f": "a52e4174fc882bdce5b6308395d0ad2d45c9293d343a653831872a287ff8f20c",
+    "52c2f77264bfd6c2d7f1b2f49c107ac5867ecfdfda2f0db1ddb2d01a2d734950": "7930e45a9504fe5bdb91d9a670570d81c2b677c197c3be5ac6b3231fa6df9cc4",
+    "5345d70c866fa6d074e35e045dea7dcded864bd488271145ab480c2ebe4b54d8": "5345d70c866fa6d074e35e045dea7dcded864bd488271145ab480c2ebe4b54d8",
+    "8c918030831346fbead33f108e8c3fab84e315eef8739384d7d77c90a9060cad": "8c918030831346fbead33f108e8c3fab84e315eef8739384d7d77c90a9060cad",
+    "97e8c3241c881b612c67482ec7106ad01b5fcaaab228a0469936d3b084b8b9f8": "daf76ddb4b823aafb049626fa9f705e564ede81833b9e5d08c963849fb436aa2",
+    "b40f75f55fb1e61bcb3de6f7ece6c86a56e7a4e1f2ce69108913da1e6bf07042": "51c95ba0c542a0541bfe21ebc14ccefdd3e5d142c724c82528490d660500f460",
+    "b6e1ada900244aaf95dac567beff9bb66c2e712d17a472a000bb7fbfee731bf1": "65cacc2dad7cf0ee8fea7ecef5216ac23e8d073413aebbdb05ef245949bd224a",
+    "be95a643565801796f5130f8c8678c9936e317f628ec8bcdfc8ceec51bf5817a": "83d2ef1823d7540781f099958029b7c06a0512cb242602e5674adaffb46896e3",
+    "c1965bc6fd686ebf32a2464df2ef7d661b19952c3f91ae527e85e2acb67af037": "61f8e55f4501c9baa91cb0bdb85729c9916e09a3849a7fbdea28cb0d295daa68",
+    "c19d09c5df1db53a90428fe0c688b0c40b43e11b6c3c14bf16faa724ade08a0e": "645aacfadd2d5764557d65a405a0f66db5030f52af9c61d8e3576c0e5ec2ebe1",
+    "d8749a16b61b1df04358e8ff85324862bb355862df3a6f3ada60a6846f3fb962": "d8749a16b61b1df04358e8ff85324862bb355862df3a6f3ada60a6846f3fb962",
+    "f1b9f009adc43bd468e552191f89df46b3f15bb5260a08841ce08c2c2510c33f": "d2b5ff8a839c23512f3c8d21157132822777de62b68ae60ba141aff44815a560",
+    "f99ddcce3f66eee4212dc867e04571479d3369ab4619b7325505493c9f3efc78": "d2dfbef8aa15e212d028bb970aacd8794469556bda57d457e0eb165fbfda64d4"
+  },
+  "lan_report_json_hash_map": {
+    "5de7c6145b77d9804eb0ce52dbbe6379a47fa19850cb0adc7bdadbf048125e83": "e16a9228ed497d6f4e7f1237962be3b20610a62e37643a420894e4f2a29e9e33",
+    "8140a8c8127f627adafc6cdac73d8327554731d5635eb72d121d6441d98f2cce": "9e71601f9515d1a1d51be48171d279ceb9ecae902183cf8c101096de62cf46d3",
+    "0654be875f572528f76166e49b2231010de8dca654a0e9d1956ca55b0cc3138d": "b13266d0e13b92196b3739f098a08f7a58c64f5f7daa38765c7c34b7d634bbb8",
+    "5cfda7cac97b08b3f7c9b6d0c95952251d53171a047a9348d3dd4bbe42ba1598": "650169eb21ee4d23f91a2fcde0e95770f03c58b318593563248e3e5e038f7367"
+  },
+  "lan_frozen_canvas": {
+    "files": [
+      "lan/02-frozen-p1.png",
+      "lan/02-frozen-p2.png",
+      "lan/02-frozen-p3.png",
+      "lan/02-frozen-p4.png"
+    ],
+    "identical_before": true,
+    "identical_after": true,
+    "sha256_before": [
+      "8140a8c8127f627adafc6cdac73d8327554731d5635eb72d121d6441d98f2cce"
+    ],
+    "sha256_after": [
+      "9e71601f9515d1a1d51be48171d279ceb9ecae902183cf8c101096de62cf46d3"
+    ],
+    "report_hash_token": "8140a8c8127f",
+    "note": "evidence/lan/report.json records the frozen canvas hash 8140a8c8127f..., the SHA-256 prefix of 02-frozen-p*.png; the four captures remain byte-identical to each other after re-encoding, so the recorded equality between clients still holds (old prefix -> new sha256 below)."
+  }
+}

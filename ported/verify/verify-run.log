@@ -1,0 +1,10 @@
+source integrity: PASS
+geometry: {"viewport":[1920,1080],"devicePixelRatio":1,"stage":[960,720],"scale":"3","canvasBacking":[960,720]} PASS
+boot log: PASS {"disc":"Loaded CD Image: /Metal Slug X.img[+sub] (104320608 bytes)","serial":"CD-ROM ID: SLUS01212","exe":"manual booting 'SLUS_012.12;1'","geometry":"[Core]: Geometry: 256x240, Aspect: 1.333, FPS: 60.00, Sample rate: 44100.00 Hz","pixel_format":"Using PIXEL_FORMAT 2"}
+pixel fidelity @menu: PASS 3x uniform 100% exact 89.138% maxΔ 1 | 2x uniform 100% exact 89.138% maxΔ 1
+input & play: PASS {"gameplay-02-running-right.png":439227,"gameplay-03-shooting.png":401868,"gameplay-04-shooting-enemy-hit.png":447975,"gameplay-05-stopped.png":417852,"gameplay-06-jumping.png":452322,"gameplay-07-after-jump.png":406287,"gameplay-08-firing-left.png":407205,"gameplay-09-grenade.png":407736}
+gameplay frame blocks uniform: 100% PASS
+reproducibility: PASS byte-identical canvas PNG
+
+ALL CHECKS: PASS
+verify_exit=0

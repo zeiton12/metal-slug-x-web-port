@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "original": {
+    "Metal Slug X.img": {
+      "size": 104320608,
+      "sha256": "8c918030831346fbead33f108e8c3fab84e315eef8739384d7d77c90a9060cad"
+    },
+    "Metal Slug X.sub": {
+      "size": 4257984,
+      "sha256": "1469f4c80711025e3fe1e1fa2ab7495a82bc24a177fe2af1fe5fe9d541ee472b"
+    },
+    "Metal Slug X.ccd": {
+      "size": 771,
+      "sha256": "5345d70c866fa6d074e35e045dea7dcded864bd488271145ab480c2ebe4b54d8"
+    }
+  },
+  "reconstructed": {
+    "Metal Slug X.img": {
+      "size": 104320608,
+      "sha256": "8c918030831346fbead33f108e8c3fab84e315eef8739384d7d77c90a9060cad",
+      "identical": true
+    },
+    "Metal Slug X.sub": {
+      "size": 4257984,
+      "sha256": "1469f4c80711025e3fe1e1fa2ab7495a82bc24a177fe2af1fe5fe9d541ee472b",
+      "identical": true
+    }
+  },
+  "ccd_copy": {
+    "size": 771,
+    "sha256": "5345d70c866fa6d074e35e045dea7dcded864bd488271145ab480c2ebe4b54d8",
+    "identical": true
+  },
+  "disc_container": {
+    "path": "rom/Metal Slug X.disc.xz",
+    "size": 15205244,
+    "sha256": "d8749a16b61b1df04358e8ff85324862bb355862df3a6f3ada60a6846f3fb962",
+    "decode_ms": 945
+  },
+  "sectors": 44354,
+  "raw_bytes_img_sub": 108578592,
+  "container_bytes": 15205244,
+  "ratio": 0.14004
+}

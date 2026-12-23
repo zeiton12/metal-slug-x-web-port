@@ -1,0 +1,241 @@
+[log] {playPause: Object, play: Object, pause: Object, restart: Object, mute: Object}
+[warning] Warning: Enlarging memory arrays, this is not fast! 16777216,134217728
+[warning] enlarged memory arrays from 16777216 to 134217728, took 8 ms (has ArrayBuffer.transfer? false)
+[log] [-v, /Metal Slug X.img]
+[log] Built for EmulatorJS
+[log] Download a copy from https://github.com/EmulatorJS/EmulatorJS
+[log] View the licence here: https://github.com/EmulatorJS/EmulatorJS/blob/main/LICENSE
+[log] [INFO] [Config]: Looking for config in: "/home/web_user/.config/retroarch/retroarch.cfg".
+[log] [INFO] RetroArch 1.21.0 (Git 6dd4353)
+[log] [INFO] === Build =======================================
+[log] [INFO] Capabilities: 
+[log] [INFO] Version: 1.21.0
+[log] [INFO] Git: 6dd4353
+[log] [INFO] Built: Jun 14 2025
+[log] [INFO] =================================================
+[log] [INFO] [Input]: Found input driver: "emulatorjs".
+[log] [INFO] [Overrides]: Redirecting save file to "/data/saves/PCSX-ReARMed/Metal Slug X.srm".
+[log] [INFO] [Overrides]: Redirecting save state to "/home/web_user/retroarch/userdata/states/PCSX-ReARMed/Metal Slug X.state".
+[log] [INFO] [Environ]: GET_LOG_INTERFACE.
+[log] [INFO] [Environ]: SET_CONTROLLER_INFO.
+[log] [INFO] [Environ]: GET_CORE_OPTIONS_VERSION.
+[log] [INFO] [Environ]: RETRO_ENVIRONMENT_SET_CORE_OPTIONS_V2_INTL.
+[log] Setting up core settings with path: /home/web_user/retroarch/userdata/config/PCSX-ReARMed/PCSX-ReARMed.opt
+[log] [INFO] [Environ]: GET_MESSAGE_INTERFACE_VERSION.
+[log] [libretro INFO] Memcard 2: disabled
+[log] [libretro INFO] Starting PCSX-ReARMed 092633f8 (cc Clang 21.0.0git (https:/github.com/llvm/llvm-project 23e3cbb2e82b62586266116c8ab77ce68e412cf8) 32bit pic gpu=peops)
+[log] [libretro INFO] build time: Jun 14 2025 13:36:52
+[log] [libretro INFO] psxMap: tried to map @80000000, got 0x5e3e50
+[log] [libretro INFO] psxMap: tried to map @77000000, got 0x5e3e50
+[log] [libretro INFO] psxMap: tried to map @1f800000, got 0x5a6c08
+[log] [libretro INFO] psxMap: tried to map @1fc00000, got 0x7f3e58
+[log] [WARN] [Environ]: SYSTEM DIR is empty, assume CONTENT DIR /Metal Slug X.img
+[log] [INFO] [Environ]: SYSTEM_DIRECTORY: "/".
+[log] [libretro INFO] No BIOS files found.
+[log] [WARN] [Environ]: SET_MESSAGE_EXT: No PlayStation BIOS file found - add for better compatibility
+[log] [INFO] [Environ]: GET_CAN_DUPE: true
+[log] [INFO] [Environ]: GET_DISK_CONTROL_INTERFACE_VERSION.
+[log] [INFO] [Environ]: SET_DISK_CONTROL_EXT_INTERFACE.
+[log] [INFO] [Environ]: GET_RUMBLE_INTERFACE.
+[log] [INFO] [Environ]: PERFORMANCE_LEVEL: 6.
+[log] [INFO] [Content]: Content loading skipped. Implementation will load it on its own.
+[log] [INFO] [Environ]: SET_INPUT_DESCRIPTORS:
+[log] [INFO] [Environ]: SET_PIXEL_FORMAT: RGB565.
+[log] [libretro INFO] Using PIXEL_FORMAT 2
+[log] [libretro INFO] plugin: /builtin_gpu
+[log] [libretro INFO] plugin: /builtin_spu
+[log] [libretro INFO] Plugins loaded.
+[log] [libretro INFO] Loaded CD Image: /Metal Slug X.img[+sub] (104320608 bytes).
+[log] [libretro INFO] CD-ROM Label: METALSLUGX                      
+[log] [libretro INFO] CD-ROM ID: SLUS01212
+[log] [libretro INFO] CD-ROM EXE Name: SLUS_012.12;1
+[log] [libretro INFO] manual booting 'SLUS_012.12;1' pc=80082a44
+[log] [libretro INFO] note: running with HLE BIOS, expect compatibility problems
+[log] [libretro INFO] ----------------------------------------------------------
+[log] [INFO] [Environ]: SET_MEMORY_MAPS.
+[log] [INFO] [Environ]: SET_AUDIO_BUFFER_STATUS_CALLBACK.
+[log] [INFO] [SRAM]: Skipping SRAM load.
+[log] [INFO] [Core]: Version of libretro API: 1, Compiled against API: 1
+[log] [INFO] [Core]: Geometry: 256x240, Aspect: 1.333, FPS: 60.00, Sample rate: 44100.00 Hz.
+[log] [INFO] [Video]: Set video size to: 960x720.
+[log] [INFO] [EMSCRIPTEN/WebGL]: Dimensions: 300x150
+[log] [INFO] [GL]: Found GL context: "webgl_emscripten".
+[log] [INFO] [GL]: Detecting screen resolution: 300x150.
+[log] [INFO] [GL]: Vendor: WebKit, Renderer: WebKit WebGL.
+[log] [INFO] [GL]: Version: OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)).
+[log] [WARN] [GL]: GLES implementation does not have BGRA8888 extension.
+[log] [GL]: 32-bit path will require conversion.
+[log] [INFO] [GL]: Using resolution 300x150.
+[log] [INFO] [GL]: Default shader backend found: glsl.
+[log] [INFO] [Shader driver]: Using GLSL shader backend.
+[log] [WARN] [GL]: Stock GLSL shaders will be used.
+[log] [INFO] [GLSL]: Found GLSL vertex shader.
+[log] [INFO] Shader log: WARNING: 0:5: 'GL_OES_standard_derivatives' : extension is not supported
+[log] 
+[log] [INFO] [GLSL]: Found GLSL fragment shader.
+[log] [INFO] Shader log: WARNING: 0:5: 'GL_OES_standard_derivatives' : extension is not supported
+[log] 
+[log] [INFO] [GLSL]: Linking GLSL program.
+[log] [INFO] [GLSL]: Found GLSL vertex shader.
+[log] [INFO] [GLSL]: Found GLSL fragment shader.
+[log] [INFO] [GLSL]: Linking GLSL program.
+[log] [INFO] [GLSL]: Found GLSL vertex shader.
+[log] [INFO] Shader log: WARNING: 0:5: 'GL_OES_standard_derivatives' : extension is not supported
+[log] 
+[log] [INFO] [GLSL]: Found GLSL fragment shader.
+[log] [INFO] Shader log: WARNING: 0:5: 'GL_OES_standard_derivatives' : extension is not supported
+[log] 
+[log] [INFO] [GLSL]: Linking GLSL program.
+[log] [INFO] [GL]: Using 4 textures.
+[log] [INFO] [GL]: Loaded 1 program(s).
+[log] [INFO] [Video]: Found display server: "null".
+[log] [INFO] [Audio]: Set audio input rate to: 44100.00 Hz.
+[log] [INFO] [OpenAL]: Using 10 buffers of 1024 bytes.
+[log] [INFO] [Audio]: Started synchronous audio driver.
+[log] [INFO] [Display]: Found display driver: "gl".
+[log] [INFO] [Config]: Saved new config to "/home/web_user/.config/retroarch/retroarch.cfg".
+[log] [libretro INFO] port: 1  device: standard
+[log] [libretro INFO] port: 2  device: standard
+[log] [libretro INFO] port: 3  device: standard
+[log] [libretro INFO] port: 4  device: standard
+[log] [libretro INFO] port: 5  device: standard
+[log] [libretro INFO] port: 6  device: standard
+[log] [libretro INFO] port: 7  device: standard
+[log] [libretro INFO] port: 8  device: standard
+[log] [INFO] [Playlist]: Loading history file: "/home/web_user/.config/retroarch/content_history.lpl".
+[log] [INFO] [Playlist]: Loading history file: "/home/web_user/.config/retroarch/content_music_history.lpl".
+[log] [INFO] [Playlist]: Loading favorites file: "/home/web_user/.config/retroarch/content_favorites.lpl".
+[log] [ERROR] Cannot push NULL or empty core path into the playlist.
+[log] Available core options {}
+[log] retroarch_core pcsx_rearmed
+[log] invalid core option retroarch_core. This is not an error.
+[log] ejs_threads disabled
+[log] invalid core option ejs_threads. This is not an error.
+[log] shader disabled
+[log] [ERROR] [GL]: none shader not supported, falling back to stock GLSL
+[log] [INFO] [Shader driver]: Using GLSL shader backend.
+[log] [WARN] [GL]: Stock GLSL shaders will be used.
+[log] [INFO] [GLSL]: Found GLSL vertex shader.
+[log] [INFO] [GLSL]: Found GLSL fragment shader.
+[log] [INFO] [GLSL]: Linking GLSL program.
+[log] [INFO] [GLSL]: Found GLSL vertex shader.
+[log] [INFO] [GLSL]: Found GLSL fragment shader.
+[log] [INFO] [GLSL]: Linking GLSL program.
+[log] [INFO] [GLSL]: Found GLSL vertex shader.
+[log] [INFO] [GLSL]: Found GLSL fragment shader.
+[log] [INFO] [GLSL]: Linking GLSL program.
+[log] [INFO] [Shaders]: Applying shader: "".
+[log] invalid core option shader. This is not an error.
+[log] webgl2Enabled enabled
+[log] invalid core option webgl2Enabled. This is not an error.
+[log] fps hide
+[log] vsync enabled
+[log] invalid core option vsync. This is not an error.
+[log] videoRotation 0
+[log] invalid core option videoRotation. This is not an error.
+[log] screenshotSource canvas
+[log] invalid core option screenshotSource. This is not an error.
+[log] screenshotFormat png
+[log] invalid core option screenshotFormat. This is not an error.
+[log] screenshotUpscale 1
+[log] invalid core option screenshotUpscale. This is not an error.
+[log] screenRecordFPS 30
+[log] invalid core option screenRecordFPS. This is not an error.
+[log] screenRecordFormat mp4
+[log] invalid core option screenRecordFormat. This is not an error.
+[log] screenRecordUpscale 1
+[log] invalid core option screenRecordUpscale. This is not an error.
+[log] screenRecordVideoBitrate 2621440
+[log] invalid core option screenRecordVideoBitrate. This is not an error.
+[log] screenRecordAudioBitrate 196608
+[log] invalid core option screenRecordAudioBitrate. This is not an error.
+[log] fastForward disabled
+[log] invalid core option fastForward. This is not an error.
+[log] ff-ratio 3.0
+[log] invalid core option ff-ratio. This is not an error.
+[log] slowMotion disabled
+[log] invalid core option slowMotion. This is not an error.
+[log] sm-ratio 3.0
+[log] invalid core option sm-ratio. This is not an error.
+[log] rewindEnabled disabled
+[log] invalid core option rewindEnabled. This is not an error.
+[log] menubarBehavior downward
+[log] invalid core option menubarBehavior. This is not an error.
+[log] keyboardInput disabled
+[log] invalid core option keyboardInput. This is not an error.
+[log] altKeyboardInput disabled
+[log] invalid core option altKeyboardInput. This is not an error.
+[log] lockMouse disabled
+[log] invalid core option lockMouse. This is not an error.
+[log] save-state-slot 1
+[log] invalid core option save-state-slot. This is not an error.
+[log] save-state-location download
+[log] invalid core option save-state-location. This is not an error.
+[log] save-save-interval 300
+[log] Saving every 300000 miliseconds
+[log] invalid core option save-save-interval. This is not an error.
+[log] pcsx_rearmed_region auto
+[log] pcsx_rearmed_bios auto
+[log] pcsx_rearmed_show_bios_bootlogo disabled
+[log] pcsx_rearmed_memcard2 disabled
+[log] pcsx_rearmed_psxclock auto
+[log] pcsx_rearmed_dithering enabled
+[log] pcsx_rearmed_frameskip_type disabled
+[log] pcsx_rearmed_frameskip_threshold 33
+[log] pcsx_rearmed_frameskip_interval 3
+[log] pcsx_rearmed_display_fps_v2 disabled
+[log] pcsx_rearmed_fractional_framerate auto
+[log] pcsx_rearmed_rgb32_output disabled
+[log] pcsx_rearmed_gpu_slow_llists auto
+[log] pcsx_rearmed_show_overscan disabled
+[log] pcsx_rearmed_screen_centering auto
+[log] pcsx_rearmed_screen_centering_x 0
+[log] pcsx_rearmed_screen_centering_y 0
+[log] pcsx_rearmed_screen_centering_h_adj 0
+[log] pcsx_rearmed_show_gpu_peops_settings disabled
+[log] pcsx_rearmed_gpu_peops_odd_even_bit disabled
+[log] pcsx_rearmed_gpu_peops_expand_screen_width disabled
+[log] pcsx_rearmed_gpu_peops_ignore_brightness disabled
+[log] pcsx_rearmed_gpu_peops_disable_coord_check disabled
+[log] pcsx_rearmed_gpu_peops_lazy_screen_update disabled
+[log] pcsx_rearmed_gpu_peops_repeated_triangles disabled
+[log] pcsx_rearmed_gpu_peops_quads_with_triangles disabled
+[log] pcsx_rearmed_gpu_peops_fake_busy_state disabled
+[log] pcsx_rearmed_spu_reverb enabled
+[log] pcsx_rearmed_spu_interpolation simple
+[log] pcsx_rearmed_nocdaudio enabled
+[log] pcsx_rearmed_noxadecoding enabled
+[log] pcsx_rearmed_show_input_settings disabled
+[log] pcsx_rearmed_analog_axis_modifier square
+[log] pcsx_rearmed_vibration enabled
+[log] pcsx_rearmed_analog_combo l1+r1+select
+[log] pcsx_rearmed_multitap disabled
+[log] pcsx_rearmed_negcon_deadzone 0
+[log] pcsx_rearmed_negcon_response linear
+[log] pcsx_rearmed_input_sensitivity 1.00
+[log] pcsx_rearmed_crosshair1 disabled
+[log] pcsx_rearmed_crosshair2 disabled
+[log] pcsx_rearmed_konamigunadjustx 0
+[log] pcsx_rearmed_konamigunadjusty 0
+[log] pcsx_rearmed_gunconadjustx 0
+[log] pcsx_rearmed_gunconadjusty 0
+[log] pcsx_rearmed_gunconadjustratiox 1.00
+[log] pcsx_rearmed_gunconadjustratioy 1.00
+[log] pcsx_rearmed_icache_emulation enabled
+[log] pcsx_rearmed_exception_emulation disabled
+[log] pcsx_rearmed_cd_turbo disabled
+[log] pcsx_rearmed_nostalls disabled
+[log] Available core options {retroarch_core: Object, ejs_threads: Object, shader: Object, webgl2Enabled: Object, fps: Object}
+[log] pcsx_rearmed_frameskip_type disabled
+[log] pcsx_rearmed_dithering enabled
+[log] pcsx_rearmed_spu_interpolation gaussian
+[log] [ERROR] [EMSCRIPTEN]: Could not get screen dimensions!
+[log] [INFO] [Environ]: RETRO_ENVIRONMENT_SET_MINIMUM_AUDIO_LATENCY.
+[log] [INFO] [Environ]: SET_GEOMETRY: 640x480, Aspect: 1.333.
+[log] [INFO] [Environ]: SET_GEOMETRY: 256x240, Aspect: 1.333.
+[log] [INFO] Setting real canvas size: 960 x 720
+[log] {0fefe1e5-dda6-f553-b7ba-9d730b41098a: Object}
+[log] {domain: 127.0.0.1:8148, game_id: 1999, room_name: Metal Slug X, player_name: Player 1, userid: 0fefe1e5-dda6-f553-b7ba-9d730b41098a}
+[log] [INFO] [Environ]: SET_GEOMETRY: 320x240, Aspect: 1.333.
+[log] [INFO] Setting real canvas size: 640 x 480
+[log] [INFO] Setting real canvas size: 960 x 720

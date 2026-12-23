@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.br binary
+*.xz binary
+*.data binary
+*.woff2 binary
+*.png binary
+*.zip binary
+*.tgz binary
+*.img binary
+*.sub binary
