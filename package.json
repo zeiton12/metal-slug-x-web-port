@@ -1,6 +1,6 @@
 {
   "name": "metal-slug-x-web-port",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Metal Slug X - Web Port: the original PlayStation disc running in the browser, served by a zero-dependency Node.js server with LAN multiplayer and service commands.",
   "type": "module",
   "bin": {
